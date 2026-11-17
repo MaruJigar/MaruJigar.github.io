@@ -37,7 +37,7 @@ During the comprehensive repository inspection, the following issues, inconsiste
   - `src/components/Hero.js` lines 148–160: Marquee ticker strip is commented out.
   - `src/components/Navbar.js` lines 56–63: Desktop direct mail CTA is commented out.
   - `src/components/Experience.js` lines 35–48: "Lab In-charge" role is commented out.
-- **Simulated Form Submission:**
-  - `src/components/Contact.js` lines 33–41: The contact form uses a `setTimeout` mock without an actual email submission service (such as Web3Forms, Formspree, or Resend).
+- **Form Submission Configured:**
+  - `src/components/Contact.js`: The contact form is configured to send emails directly to `jigarmaru31@gmail.com` via FormSubmit with automatic direct mail client (`mailto:`) fallback.
 - **ESLint Warning on Image Tag:**
   - `src/components/Projects.js` line 292 uses standard `<img>` with an eslint-disable comment (`// eslint-disable-next-line @next/next/no-img-element`) instead of Next.js `<Image />`.

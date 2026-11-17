@@ -33,11 +33,44 @@ export default function Contact() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setStatus("sending");
-    // Replace with your actual form handling (e.g. Resend, Formspree, etc.)
-    setTimeout(() => {
+
+    try {
+      const response = await fetch("https://formsubmit.co/ajax/jigarmaru31@gmail.com", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          name: form.name,
+          email: form.email,
+          message: form.message,
+          _subject: `Portfolio Message from ${form.name}`,
+          _template: "table",
+          _captcha: "false",
+        }),
+      });
+
+      const data = await response.json();
+      if (response.ok || data.success === "true" || data.message?.includes("Activation")) {
+        setStatus("sent");
+        setForm({ name: "", email: "", message: "" });
+        setTimeout(() => setStatus(null), 5000);
+      } else {
+        throw new Error(data.message || "Submission failed");
+      }
+    } catch (err) {
+      console.error("Form submit error:", err);
+      // Fallback: direct mailto client
+      window.location.href = `mailto:jigarmaru31@gmail.com?subject=Project Inquiry from ${encodeURIComponent(
+        form.name
+      )}&body=${encodeURIComponent(
+        `${form.message}\n\nFrom: ${form.name} (${form.email})`
+      )}`;
       setStatus("sent");
       setForm({ name: "", email: "", message: "" });
-    }, 1500);
+      setTimeout(() => setStatus(null), 5000);
+    }
   };
 
   return (

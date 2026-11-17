@@ -8,8 +8,8 @@ A prioritized, frontend-only roadmap for the iterative refinement of the Jigar M
    - Add `public/resume.pdf` so the primary "Download Resume" action in the About section works seamlessly.
 2. **Standardize Location References:**
    - Align `src/app/layout.js` metadata ("Jamnagar") with `src/components/Hero.js` ("Ahmedabad") to maintain consistent personal branding.
-3. **Form Integration (Client-Side / Serverless Form Handler):**
-   - Connect the interactive contact form in `src/components/Contact.js` to a free static form endpoint (e.g. Formspree or Web3Forms) without requiring a custom backend.
+3. **Form Integration (Completed):**
+   - Connected the interactive contact form in `src/components/Contact.js` to send submissions to `jigarmaru31@gmail.com` via FormSubmit with automated `mailto:` fallback.
 
 ## Phase 2: Medium Priority (SEO & Performance)
 

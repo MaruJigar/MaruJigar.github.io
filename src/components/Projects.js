@@ -212,7 +212,7 @@ export default function Projects() {
               <button
                 key={f}
                 onClick={() => setActiveFilter(f)}
-                className={`px-4 py-1.5 rounded-full text-xs font-medium uppercase tracking-wider transition-all duration-300 ${
+                className={`px-4 py-2.5 md:py-1.5 min-h-[44px] md:min-h-0 inline-flex items-center justify-center rounded-full text-xs font-medium uppercase tracking-wider transition-all duration-300 ${
                   activeFilter === f
                     ? "bg-[#111] text-[#f8f8f6]"
                     : "border border-[#111]/20 text-[#111]/50 hover:border-[#111]/60 hover:text-[#111]"

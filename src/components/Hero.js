@@ -125,7 +125,7 @@ export default function Hero() {
         <div className="flex items-center gap-3">
           <a
             href="#projects"
-            className="bg-[#111] text-[#f8f8f6] font-medium rounded-full
+            className="inline-flex items-center justify-center min-h-[44px] bg-[#111] text-[#f8f8f6] font-medium rounded-full
               hover:bg-[#333] transition-all duration-300"
             style={{ fontSize: "clamp(11px, 1.4vh, 14px)", padding: "clamp(8px, 1.2vh, 12px) clamp(16px, 2vw, 24px)" }}
           >
@@ -133,7 +133,7 @@ export default function Hero() {
           </a>
           <a
             href="#contact"
-            className="border border-[#111] text-[#111] font-medium rounded-full
+            className="inline-flex items-center justify-center min-h-[44px] border border-[#111] text-[#111] font-medium rounded-full
               hover:bg-[#111] hover:text-[#f8f8f6] transition-all duration-300"
             style={{ fontSize: "clamp(11px, 1.4vh, 14px)", padding: "clamp(8px, 1.2vh, 12px) clamp(16px, 2vw, 24px)" }}
           >

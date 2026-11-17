@@ -29,7 +29,7 @@ export default function Navbar() {
     >
       <nav className="max-w-[1400px] mx-auto px-6 md:px-12 flex items-center justify-between">
         {/* Logo */}
-        <a href="#" className="flex items-center gap-1 group">
+        <a href="#" className="flex items-center gap-1 group min-h-[44px]">
           <span
             style={{ fontFamily: "var(--font-display)", fontWeight: 900 }}
             className="text-2xl tracking-tight text-[#111] uppercase leading-none"
@@ -65,7 +65,7 @@ export default function Navbar() {
         {/* Mobile Menu Toggle */}
         <button
           onClick={() => setMenuOpen(!menuOpen)}
-          className="md:hidden flex flex-col gap-1.5 w-7 h-7 justify-center items-end"
+          className="md:hidden min-w-[44px] min-h-[44px] w-11 h-11 flex flex-col gap-1.5 justify-center items-end"
           aria-label="Toggle menu"
         >
           <span

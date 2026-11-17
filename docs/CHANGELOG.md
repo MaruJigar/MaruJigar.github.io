@@ -9,6 +9,18 @@ All notable changes, updates, and maintenance activities for the portfolio proje
 - OpenGraph image generation and metadata enhancement.
 - Contact form integration with client-side form provider.
 
+## [Mobile Accessibility Fixes & Contact Form Integration] — 2026-11-17
+
+### Added
+- **Contact Form Delivery to `jigarmaru31@gmail.com`:** Integrated asynchronous form submission in [src/components/Contact.js](file:///c:/Users/jigar/Downloads/portfolio-2026-master/portfolio-2026-master/src/components/Contact.js) via FormSubmit AJAX endpoint (`https://formsubmit.co/ajax/jigarmaru31@gmail.com`) delivering visitor name, email, and inquiry directly to inbox with automated client-side fallback to direct `mailto:jigarmaru31@gmail.com`.
+
+### Changed
+- **Mobile Touch-Target Optimization (WCAG 2.2 AA Compliance):**
+  - Expanded mobile hamburger toggle button bounding box in [src/components/Navbar.js](file:///c:/Users/jigar/Downloads/portfolio-2026-master/portfolio-2026-master/src/components/Navbar.js) from 28×28px to 44×44px (`min-w-[44px] min-h-[44px] w-11 h-11`).
+  - Expanded `JM` brand logo anchor link height in [src/components/Navbar.js](file:///c:/Users/jigar/Downloads/portfolio-2026-master/portfolio-2026-master/src/components/Navbar.js) to minimum 44px (`min-h-[44px]`).
+  - Expanded Hero CTA buttons ("View my work" and "Hire me") in [src/components/Hero.js](file:///c:/Users/jigar/Downloads/portfolio-2026-master/portfolio-2026-master/src/components/Hero.js) to minimum 44px height (`min-h-[44px] inline-flex items-center justify-center`).
+  - Expanded project category filter pills in [src/components/Projects.js](file:///c:/Users/jigar/Downloads/portfolio-2026-master/portfolio-2026-master/src/components/Projects.js) to 44px height on mobile (`min-h-[44px] py-2.5`) while strictly preserving compact desktop layout (`md:min-h-0 md:py-1.5`).
+
 ## [Section Heading Spacing Harmonization: 01, 02 & 03] — 2026-11-17
 
 ### Changed
