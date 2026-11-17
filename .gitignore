@@ -63,6 +63,8 @@ next-env.d.ts
 
 # Antigravity & AI local cache / execution artifacts (preserve docs, rules, skills, agents)
 .antigravity/
-.agent/scratch/
-.agent/tmp/
-.agent/cache/
+.agent
+.antigravity/workspace.yaml
+.antigravity/workspace/
+./docs/
+GEMINI.md   
