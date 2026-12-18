@@ -10,7 +10,7 @@ const projects = [
       "Pancreatic Cancer detection AI/ML web platform. Led the project from inception to delivery — coordinating ML engineers, frontend devs, and medical stakeholders to ensure regulatory alignment and on-time launch.",
     tags: ["AI/ML", "Healthcare", "Web Platform", "Python"],
     type: "AI / Healthcare",
-    img: "/HealioScan PAMLEE Device Mockup.png",
+    img: "/HealioScan PAMLEE Device Mockup.webp",
     link: "https://healioscan.com/",
     featured: true,
   },
@@ -21,7 +21,7 @@ const projects = [
       "Bath accessories coupon and marketing cross-platform application. Managed full SDLC including UX research, sprint planning, and coordinating iOS/Android developers to deliver on schedule.",
     tags: ["Cross-Platform", "iOS", "Android", "Marketing"],
     type: "Mobile App",
-    img: "/Qera Bath Asset Rewards App Poster.png",
+    img: "/Qera Bath Asset Rewards App Poster.webp",
     link: "https://play.google.com/store/apps/details?id=com.qerabathassets.app&hl=en_IN",
     isPlayStore: true,
     featured: true,
@@ -33,7 +33,7 @@ const projects = [
       "Official website and administrative panel for Ambaji Temple. Defined system requirements, coordinated design and development teams, and oversaw QA to ensure a seamless public-facing and admin experience.",
     tags: ["Web", "Admin Panel", "CMS", "React"],
     type: "Web Platform",
-    img: "/Ambaji Mohanthal Prasad Website Mockup.png",
+    img: "/Ambaji Mohanthal Prasad Website Mockup.webp",
     link: "https://ambajitemple.in",
     featured: false,
   },
@@ -44,7 +44,7 @@ const projects = [
       "Android & iOS passport management application. Managed end-to-end delivery including timeline planning, freelancer coordination, and quality assurance across both platforms.",
     tags: ["Android", "iOS", "React Native", "APIs"],
     type: "Mobile App",
-    img: "/Portl Dubai Experiences Showcase.png",
+    img: "/Portl Dubai Experiences Showcase.webp",
     link: "https://passportv3.io/",
     featured: false,
   },
@@ -55,7 +55,7 @@ const projects = [
       "Full-featured e-commerce website for home essentials. Oversaw product discovery, vendor coordination, sprint reviews, and UAT — ensuring all deliverables met client expectations within budget.",
     tags: ["E-Commerce", "Next.js", "Node.js", "MongoDB"],
     type: "E-Commerce",
-    img: "/GHAR SANSAR E-Commerce Mockup.png",
+    img: "/GHAR SANSAR E-Commerce Mockup.webp",
     link: "https://gharsansar.shop/",
     featured: false,
   },
@@ -66,7 +66,7 @@ const projects = [
       "Corporate website for a tech venture firm. Managed scope definition, content strategy, and coordinated design and dev resources to deliver a polished, professional presence.",
     tags: ["Corporate", "Web", "Branding", "CMS"],
     type: "Web Platform",
-    img: "/Zynext Ventures Futuristic Website Mockup.png",
+    img: "/Zynext Ventures Futuristic Website Mockup.webp",
     link: "https://www.zynextventures.com/",
     featured: false,
   },
@@ -77,7 +77,7 @@ const projects = [
       "A fashion-focused direct-to-consumer e-commerce platform built using a headless commerce architecture. Combines a Next.js storefront with a customized Medusa.js v2 backend, extending standard commerce functionality with fashion-specific product management, merchandising, influencer management, customer interactions, and fulfillment operations. Production integrations include Stripe, Shiprocket, and Resend.",
     tags: ["Next.js", "Medusa.js v2", "Stripe", "Shiprocket", "Resend", "PostgreSQL"],
     type: "E-Commerce",
-    img: "/INDIKNOT Editorial Shop on Laptop.png",
+    img: "/INDIKNOT Editorial Shop on Laptop.webp",
     link: "https://indiknot.com/",
     featured: true,
   },
@@ -88,7 +88,7 @@ const projects = [
       "Business Management & Inventory Application. A multi-platform business management and sales automation application designed to streamline distribution operations, inventory management, retailer interactions, order processing, and business reporting. Connects manufacturers, distributors, sales representatives, and retailers through an integrated ecosystem.",
     tags: ["React Native", "Expo", "NestJS", "TypeScript", "Tailwind CSS", "PostgreSQL"],
     type: "Mobile App",
-    img: "/vikas marketing.png",
+    img: "/vikas marketing.webp",
     link: null,
     featured: true,
   },
@@ -99,7 +99,7 @@ const projects = [
       "Corporate web platform for an agricultural commodities export business focused on international markets. Features a premium product catalogue across nuts, spices, herbs, grains, seeds, and dry fruits, along with sourcing capabilities, quality assurance processes, and international inquiry workflows.",
     tags: ["Web Platform", "Next.js", "Tailwind CSS", "Corporate", "B2B Export"],
     type: "Web Platform",
-    img: "/akshar-exports.png",
+    img: "/akshar-exports.webp",
     link: "https://www.akshar-exports.com/",
     featured: true,
   },
@@ -110,7 +110,7 @@ const projects = [
       "Community and social impact organization web platform presenting youth leadership initiatives, community service projects, event coordination, and member engagement across Gujarat.",
     tags: ["Web Platform", "Next.js", "Community", "Leadership", "Non-Profit"],
     type: "Web Platform",
-    img: "/rotaract-sarvam.png",
+    img: "/rotaract-sarvam.webp",
     link: "https://rcsarvam.in/",
     featured: false,
   },
@@ -121,7 +121,7 @@ const projects = [
       "Precious metals bullion trading and tracking web application developed with Flutter and deployed on Vercel, providing live market pricing updates, bullion inventory visibility, and commercial client enquiry workflows.",
     tags: ["Flutter", "Web", "Vercel", "Fintech", "Bullion Trading"],
     type: "Web Platform",
-    img: "/PM Jewellers App Showcase.png",
+    img: "/PM Jewellers App Showcase.webp",
     link: "https://pm-bullion-application.vercel.app/",
     featured: false,
   },
@@ -259,6 +259,7 @@ export default function Projects() {
 
 function ProjectRow({ project, index, revealed }) {
   const [hovered, setHovered] = useState(false);
+  const [hasHovered, setHasHovered] = useState(false);
   const rowRef = useRef(null);
 
   useEffect(() => {
@@ -275,7 +276,10 @@ function ProjectRow({ project, index, revealed }) {
     <div
       ref={rowRef}
       className="relative border-b border-[#111]/10 group proj-reveal"
-      onMouseEnter={() => setHovered(true)}
+      onMouseEnter={() => {
+        setHovered(true);
+        setHasHovered(true);
+      }}
       onMouseLeave={() => setHovered(false)}
       style={{
         opacity: 0,
@@ -377,8 +381,8 @@ function ProjectRow({ project, index, revealed }) {
         </div>
       </div>
 
-      {/* Hover image preview */}
-      {project.img && (
+      {/* Hover image preview — mounted lazily on first hover */}
+      {project.img && hasHovered && (
         <div
           className={`hidden md:block absolute right-32 top-1/2 -translate-y-1/2 w-48 md:w-64 aspect-video rounded-xl overflow-hidden pointer-events-none z-20 transition-all duration-500 ${
             hovered ? "opacity-100 scale-100" : "opacity-0 scale-95"
@@ -388,6 +392,8 @@ function ProjectRow({ project, index, revealed }) {
           <img
             src={project.img}
             alt={project.title}
+            loading="lazy"
+            decoding="async"
             className="w-full h-full object-cover"
           />
         </div>

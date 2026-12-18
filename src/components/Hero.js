@@ -47,7 +47,7 @@ export default function Hero() {
     >
       {/* ── Photo — absolute to SECTION, always bottom-anchored ── */}
       <div
-        className="opacity-0-init absolute z-20 pointer-events-none overflow-hidden"
+        className="absolute z-20 pointer-events-none overflow-hidden"
         style={{
           bottom: 0,
           left: "50%",
@@ -58,7 +58,7 @@ export default function Hero() {
         }}
       >
         <Image
-          src="/photo.png"
+          src="/photo.webp"
           alt="Jigar Maru"
           fill
           className="object-contain object-bottom"
@@ -87,7 +87,7 @@ export default function Hero() {
 
         {/* LINE 1 — "Project Manager" — solid fill, BEHIND photo (z-10) */}
         <div
-          className="opacity-0-init relative z-10 font-extrabold leading-[0.88] tracking-tight text-[#111]"
+          className="relative z-10 font-extrabold leading-[0.88] tracking-tight text-[#111]"
           style={{ fontSize: "clamp(36px, min(18dvh, 14vw), 220px)" }}
         >
           Project Manager
